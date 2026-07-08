@@ -18,7 +18,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | content-strategy | 2.0.0 | 2026-05-05 |
 | copy-editing | 2.0.0 | 2026-05-05 |
 | copywriting | 2.0.1 | 2026-06-16 |
-| cro | 2.0.0 | 2026-05-05 |
+| cro | 2.1.0 | 2026-07-08 |
 | customer-research | 2.0.0 | 2026-05-05 |
 | directory-submissions | 2.0.0 | 2026-05-05 |
 | emails | 2.0.0 | 2026-05-05 |
@@ -53,6 +53,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.0.1 | 2026-05-18 |
 
 ## Recent Changes
+
+### 2.9.0 (2026-07-08)
+
+- **cro** (2.0.0 → 2.1.0): added a dedicated **Page Speed and Mobile Experience** dimension to the CRO Analysis Framework (Largest Contentful Paint target, mobile vs. desktop conversion gap as a diagnostic signal, above-the-fold content re-checked on mobile specifically, thumb-reachable tap targets, mobile keyboard types) — previously only a passing mention under Friction Points, despite mobile being the majority of traffic and load speed for most landing pages. Added a **Measurement** section (bounce rate, scroll depth, CTA click-through rate, funnel drop-off, mobile vs. desktop conversion rate, Core Web Vitals, assisted conversions) plus a baseline-before-you-change note, bringing the top-level skill to parity with the existing `references/form.md`, which already had its own Mobile Optimization and Measurement sections. Skill body only; frontmatter unchanged.
 
 ### 2.8.0 (2026-07-06)
 

@@ -2,7 +2,7 @@
 name: cro
 description: "When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms. Also use when the user says 'CRO,' 'conversion rate optimization,' 'this page isn't converting,' 'improve conversions,' 'why isn't this page working,' 'my landing page sucks,' 'form abandonment,' 'nobody's converting,' 'low conversion rate,' or 'this page needs work.' Use this even if the user just shares a URL and asks for feedback. For signup/registration flows, see signup. For post-signup activation, see onboarding. For popups/modals, see popups."
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 
 # Conversion Rate Optimization (CRO)
@@ -99,8 +99,24 @@ Analyze the page across these dimensions, in order of impact:
 - Unclear next steps
 - Confusing navigation
 - Required information that shouldn't be required
-- Mobile experience issues
-- Long load times
+
+### 8. Page Speed and Mobile Experience
+
+Most landing page traffic is mobile, and speed is a conversion factor, not just a technical one — treat this as a distinct dimension, not an afterthought under friction.
+
+**Check for:**
+- Load time, specifically Largest Contentful Paint (target under 2.5s)
+- Mobile vs. desktop conversion rate gap (a large gap points here first)
+- Above-the-fold content re-checked on mobile, not just desktop — hero, headline, and CTA often get pushed down by stacked mobile layouts
+- Tap targets sized for thumbs (44px+ minimum) and CTA reachable one-handed
+- Forms usable on mobile keyboards (correct input types, no tiny fields)
+- Heavy hero video/images that delay paint
+
+**Common issues:**
+- Desktop-first design that silently breaks the above-the-fold promise on mobile
+- CTA visible on desktop but buried 2-3 scrolls down on mobile
+- Autoplay video or large unoptimized images tanking load time
+- Sticky headers or popups that eat mobile screen real estate
 
 ---
 
@@ -160,6 +176,25 @@ When recommending experiments, consider tests for:
 - Navigation and UX
 
 **For comprehensive experiment ideas by page type**: See [references/experiments.md](references/experiments.md)
+
+---
+
+## Measurement
+
+Recommendations should be paired with what to measure, so impact is verifiable rather than assumed.
+
+### Key Metrics
+- **Conversion rate**: Visits → primary goal completion (the number everything else explains)
+- **Bounce rate**: Single-page sessions — a proxy for message match and value prop clarity
+- **Scroll depth**: How far visitors get before leaving — flags sections that lose people
+- **CTA click-through rate**: Views of the CTA → clicks, by CTA if there are several
+- **Funnel drop-off**: Where visitors exit between landing and conversion, step by step
+- **Mobile vs. desktop conversion rate**: A large gap points straight at the mobile experience
+- **Page load speed**: Core Web Vitals (especially LCP), since speed regressions suppress conversion independent of content changes
+- **Assisted conversions**: Where this page isn't the last touch, credit it appropriately rather than crediting only the final step
+
+### What to Track Before Changing Anything
+Establish a baseline for the above before shipping changes — without it, a post-change conversion swing can't be attributed to the change versus normal variance, seasonality, or traffic mix shifts.
 
 ---
 
